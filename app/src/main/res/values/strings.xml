@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">SMS Forwarder</string>
+    <string name="forwarding">Forward incoming SMS</string>
+    <string name="grant_sms">1. Allow SMS access</string>
+    <string name="grant_battery">2. Allow running in background</string>
+    <string name="grant_notifications">3. Allow notification</string>
+    <string name="channel">Background service</string>
+    <string name="running">SMS forwarding is on</string>
+    <string name="waiting">Waiting for SMS</string>
+    <string name="permissions_ok">Permissions: all granted ✓</string>
+    <string name="permissions_missing">Permissions missing. Forwarding will not work reliably until all are allowed.</string>
+    <string name="sms_denied">If Android says the setting is restricted: open App info → ⋮ → “Allow restricted settings”, then allow SMS under Permissions.</string>
+    <string name="smtp_settings">SMTP settings</string>
+    <string name="host">Host</string>
+    <string name="port">Port</string>
+    <string name="starttls">Use STARTTLS (ports 25, 587, 2587). Off = SSL/TLS (ports 465, 2465)</string>
+    <string name="username">Username</string>
+    <string name="password">Password (Resend: your API key)</string>
+    <string name="from">From (Resend: address on your verified domain)</string>
+    <string name="to">Forward to (separate several with commas)</string>
+    <string name="save">Save</string>
+    <string name="send_test">Save and send test email</string>
+    <string name="forward_last">Forward the latest SMS now</string>
+    <string name="activity">Recent activity</string>
+    <string name="none_yet">Nothing yet</string>
+    <string name="saved">Saved</string>
+    <string name="sending">Sending…</string>
+    <string name="test_ok">Test email accepted by the server ✓</string>
+    <string name="no_sms">No SMS found in the inbox</string>
+    <string name="queued">Queued. See recent activity.</string>
+    <string name="need_sms">Allow SMS access first</string>
+</resources>
